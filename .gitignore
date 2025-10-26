@@ -1,0 +1,63 @@
+.env
+# Bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+env.bak/
+pyvenv.cfg
+
+# Environment files
+.env
+.env.*
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and reports
+*.log
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Model and large binary files
+*.pt
+*.pth
+*.bin
+*.ckpt
+model/
+logs/
+
+# Databases
+*.sqlite3
+*.db
+
+# Temporary files
+*.swp
+*~
+
+# Ignore local secrets and keys
+secret_*.key
